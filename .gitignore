@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pre_t10_fix
